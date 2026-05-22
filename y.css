@@ -1,0 +1,291 @@
+/*quitar margen por defecto*/
+
+body { 
+    margin: 0;
+    font-family: Areal, sans-serif;
+    padding: 60px; /*espacio para que el sliedar*/
+}
+
+/* encabezado*/
+/* hace de que no se desborden los elementos*/
+ body header  { box-sizing: border-box; 
+ }
+
+header {
+display: flex;
+justify-content:space-between;
+align-items: center;
+background-color: #00A86B; /*color en fondo del encabezado*/
+padding: 10px 40px;
+position: fixed; /*fija el encabezado al momento de hacer*/
+width: 100%;
+top: 0;
+left: 0;
+z-index: 1000;/*asegura que quede*/
+}
+
+.logo-area{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+/* tamaño del logo */
+.logo-area img{
+    height:80px;
+}
+
+
+nav{ 
+    margin-right: 20px;
+
+}
+/*define el tamaño del logo*/
+.logo img {
+      height: 60px;
+
+ }
+
+
+ nav ul {
+      list-style: none;
+      display: flex;
+    gap: 15px;
+
+  }
+
+nav ul li a:hover {  
+
+background-color: #000000;
+
+ }
+
+
+/*slider ancho*/
+.slider-box{
+width: 1280px;
+height: auto;
+margin: 50pxn auto 0;
+overflow: hidden;
+
+}
+
+.slider-box ul{
+    display: flex;
+    padding: 0;
+    width: 400%;
+    animation: slide 20s infinite alternate ease-in-out;
+
+}
+
+.slider-box li{
+      width: 100%;
+      list-style: none;
+      position: relative;
+}
+
+.slider-box img{
+    width: 100%;
+}
+
+@keyframes slide{
+    
+   0% {margin-left: 0}
+   20% {margin-left: 0}
+
+   25% {margin-left: -100%;}
+   45% {margin-left: -100%;}
+
+   50% {margin-left: -200%;}
+   70% {margin-left: -200%;}
+
+   75% {margin-left: -300%;}
+   100% {margin-left: -300%;}
+}
+
+/* texto izquierdo */
+.info-texto{
+    width:50%;
+}
+
+
+/*texto principal*/
+body {
+    background-color: black; /* Puedes usar 'black', '#000', o '#000000' */
+    color: #000000; /* Recomendado: cambiar el color de texto a blanco para que sea legible */
+
+
+}
+
+body {
+      background-color: rgb(255, 255, 255);
+      color: #ffffff;
+      font-family: Arial, sans-serif;
+      transition: background-color 0.5s, color 0.5s;
+    }
+/*ayuda con el tamaño del encabezado*/
+    button {
+      margin: 20px;
+      padding: 10px 20px;
+      cursor: pointer;
+      border: none;
+      border-radius: 5px;
+      background-color: #444;
+      color: rgb(255, 255, 255);
+      font-size: 16px;
+    }
+/*imagenes dek mismo tamaño ventas y dulces*/
+  .card img {
+    width: 100%;
+    height: 350px; /* puedes ajustar este valor */
+    object-fit: cover; /* recorta y ajusta la imagen sin deformarla */
+  }
+
+
+ /* Personalización del menú */
+    .dropdown-menu {
+      background-color: #0ecd3a; /* azul */
+    }
+    .dropdown-menu a {
+      color: black; /* letras negras */
+    }
+    .dropdown-menu a:hover {
+      background-color: #22d0ca; /* azul más oscuro al pasar el mouse */
+      color: white; /* letras blancas al pasar el mouse */
+    }
+
+
+
+.modal input {
+  background-color: #fff;
+  color: #000;
+  border: 1px solid #ccc;
+}
+
+
+.modal input::placeholder {
+  color: #555;              /* Color del texto del placeholder */
+}
+
+
+
+.modal-title {
+  color: #000;              /* Texto negro */
+}
+
+.navbar {
+  background-color: #2E7D32;
+  color: #fff;
+}
+
+
+body header div .p-5 {
+background-color: #2E7D32;
+  color: #fff;
+}
+
+/*color de los paraofs*/
+.card-text  {
+ color: #B23A48
+}
+
+
+/* Botón turquesa */
+    .btn-primary {
+      background-color: #40E0D0; /* turquesa */
+      border-color: #40E0D0;
+      color: #fff;
+    }
+
+    /* Hover y foco del botón */
+    .btn-primary:hover,
+    .btn-primary:focus {
+      background-color: #2CA8A4; /* turquesa más fuerte */
+      border-color: #2CA8A4;
+      color: #fff;
+    }
+
+    /* Botón cuando el menú está desplegado */
+    .show > .btn-primary.dropdown-toggle {
+      background-color: #2CA8A4; /* turquesa más fuerte */
+      border-color: #2CA8A4;
+      color: #fff;
+    }
+
+    /* Menú desplegable */
+    .dropdown-menu {
+      background-color: #40E0D0; /* turquesa */
+      color: #000; /* letras negras */
+    }
+
+    /* Opciones del menú */
+    .dropdown-item {
+      color: #000; /* texto negro */
+    }
+
+    /* Hover en las opciones */
+    .dropdown-item:hover {
+      background-color: #FFD700; /* doradito */
+      color: #000; /* texto negro */
+    }
+
+/*importante no borrar es el formulario de nombre y direccion etc.*/
+ .form-label {
+  background-color: #ffffff;   /* Fondo oscuro */
+  color: #000000;              /* Texto blanco */
+}
+
+
+/* Botón turquesa con efecto dorado */
+.btn-reservacion {
+  background-color: #40E0D0; /* turquesa */
+  color: #fff;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 5px;
+  font-weight: bold;
+  text-decoration: none;
+  display: inline-block;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+/* Hover: turquesa más fuerte */
+.btn-reservacion:hover {
+  background-color: #2CA8A4; /* turquesa más intenso */
+  transform: scale(1.05);
+}
+
+/* Foco o clic */
+.btn-reservacion:focus,
+.btn-reservacion:active {
+  background-color: #2CA8A4;
+  outline: none;
+}
+
+/* Menú desplegable o lista */
+.dropdown-menu {
+  background-color: #40E0D0; /* fondo turquesa */
+  color: #000; /* texto negro */
+}
+
+/* Opciones del menú */
+.dropdown-item {
+  color: #000;
+}
+
+/* Hover en las opciones */
+.dropdown-item:hover {
+  background-color: #FFD700; /* doradito */
+  color: #000;
+}
+
+
+body {
+  background-color: #f6e9cf; /* beige cremita */
+  color: #333; /* texto gris oscuro para buena legibilidad */
+  font-family: 'Segoe UI', sans-serif;
+}
+
+
+
+
