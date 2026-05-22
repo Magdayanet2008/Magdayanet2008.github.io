@@ -288,4 +288,293 @@ body {
 
 
 
+/*esto es el pie de pagina*/
 
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.footer {
+  background-color: #222;
+  color: #ddd;
+  padding: 40px 20px;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer-col {
+  flex: 1 1 200px;
+  margin: 20px;
+}
+
+.footer-col h3 {
+  color: #00aaff;
+  margin-bottom: 15px;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-col ul li {
+  margin: 8px 0;
+}
+
+.footer-col ul li a {
+  color: #ddd;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-col ul li a:hover {
+  color: #00aaff;
+}
+
+.social-icons a {
+  display: inline-block;
+  margin-right: 10px;
+  color: #ddd;
+  font-size: 18px;
+  transition: color 0.3s;
+}
+
+.social-icons a:hover {
+  color: #00aaff;
+}
+
+.subscribe-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.subscribe-form input {
+  padding: 10px;
+  margin-bottom: 10px;
+  border: none;
+  border-radius: 4px;
+}
+
+.subscribe-form button {
+  padding: 10px;
+  background-color: #00aaff;
+  border: none;
+  border-radius: 4px;
+  color: #fff;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.subscribe-form button:hover {
+  background-color: #0088cc;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 30px;
+  border-top: 1px solid #444;
+  padding-top: 15px;
+  font-size: 14px;
+}
+
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Empuja el footer al fondo de la página */
+.pie-de-pagina {
+    margin-top: auto;
+    background-color: #222222;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    padding-top: 40px;
+}
+
+.contenedor-footer {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px 30px;
+}
+
+.grupo-footer {
+    flex: 1;
+    min-width: 250px;
+    margin: 15px;
+}
+
+.grupo-footer h3 {
+    margin-bottom: 20px;
+    border-bottom: 2px solid #0056b3;
+    padding-bottom: 10px;
+    font-size: 18px;
+}
+
+.lista-contacto {
+    list-style: none;
+}
+
+.lista-contacto li {
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+}
+
+.lista-contacto i {
+    margin-right: 15px;
+    font-size: 18px;
+    color: #0056b3;
+}
+
+.redes-sociales {
+    display: flex;
+    gap: 15px;
+}
+
+.redes-sociales a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    background-color: #333333;
+    color: #ffffff;
+    border-radius: 50%;
+    font-size: 18px;
+    transition: all 0.3s ease;
+    text-decoration: none;
+}
+
+.redes-sociales a:hover {
+    background-color: #0056b3;
+    transform: translateY(-5px);
+}
+
+.derechos {
+    text-align: center;
+    padding: 15px;
+    background-color: #111111;
+    font-size: 14px;
+    color: #aaaaaa;
+}
+
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Empuja el footer al fondo de la página */
+.pie-de-pagina {
+    margin-top: auto;
+    background-color: #222222;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    padding-top: 40px;
+}
+
+.contenedor-footer {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px 30px;
+}
+
+.grupo-footer {
+    flex: 1;
+    min-width: 250px;
+    margin: 15px;
+}
+
+.grupo-footer h3 {
+    margin-bottom: 20px;
+    border-bottom: 2px solid #0056b3;
+    padding-bottom: 10px;
+    font-size: 18px;
+}
+
+.lista-contacto {
+    list-style: none;
+}
+
+.lista-contacto li {
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+}
+
+.lista-contacto i {
+    margin-right: 15px;
+    font-size: 18px;
+    color: #0056b3;
+}
+
+.redes-sociales {
+    display: flex;
+    gap: 15px;
+}
+
+.redes-sociales a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    background-color: #333333;
+    color: #ffffff;
+    border-radius: 50%;
+    font-size: 18px;
+    transition: all 0.3s ease;
+    text-decoration: none;
+}
+
+.redes-sociales a:hover {
+    background-color: #0056b3;
+    transform: translateY(-5px);
+}
+
+.derechos {
+    text-align: center;
+    padding: 15px;
+    background-color: #111111;
+    font-size: 14px;
+    color: #aaaaaa;
+}
+
+
+i.fa-facebook {
+    font-size: 24px;       /* Tamaño del icono */
+    color: #3b5998;       /* Color oficial de Facebook */
+}
+
+footer {
+  margin: 50px 0; /* separa cada línea verticalmente */
+}
